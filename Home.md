@@ -1,6 +1,6 @@
 Projeto criado por:  
 
-Katia Goldchleger, estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie.
+Katia Goldchleger, estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie, membro da equipe de vôlei da FCI.
 
 Luana Brugnaro de Souza Braga, estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie, membro da Liga Acadêmica de IA e Ciência de Dados
 
