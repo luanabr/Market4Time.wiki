@@ -30,7 +30,7 @@ Saída:
 2. Informação de recebimento do produto por meio do cliente para o vendedor
 3. Informação de liberação do pagamento ao vendedor 
 
-![](https://app.lucidchart.com/invitations/accept/2c78df7a-e8d9-497b-8f33-1077a27b27f3)
+https://app.lucidchart.com/invitations/accept/38850005-15c5-48a1-bc00-78d1b4d6a1a5
 
 https://app.lucidchart.com/invitations/accept/32a5f4d5-4ee2-4997-8736-6bfe87fb9999
 
