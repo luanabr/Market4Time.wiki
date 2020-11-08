@@ -45,7 +45,7 @@ Pós-condições:Informação do usuário armazenada
 12. Sistema atualiza situação do usuário para “Aguardando aprovação”
 13. Sistema informa a situação do usuário que está esperando a aprovação pela Maket4Time e deve receber liberação em breve
 
-![Caso de Uso 1](https://imgur.com/Q8HJzaQ)
+![Caso de Uso 1:](https://imgur.com/Q8HJzaQ)
 https://imgur.com/Q8HJzaQ
 
 
@@ -81,7 +81,7 @@ Pós-condições:Informação de envio de produto ao consumidor
 11. Consumidor confirma e permite o pagamento
 12. Sistema atualiza compras do usuário
 
-![Caso de Uso 2](https://imgur.com/JhqQGE2)
+![Caso de Uso 2:](https://imgur.com/JhqQGE2)
 https://imgur.com/JhqQGE2
 
 
