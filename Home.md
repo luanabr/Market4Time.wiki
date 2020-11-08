@@ -4,7 +4,7 @@ Projeto criado por:
 
 **Luana Brugnaro de Souza Braga**, estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie, membro da Liga Acadêmica de IA e Ciência de Dados e integrante do Projeto Recicla MACK.
 
-**Siyu Wei**, estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie, professora assistente de Mandarim do Colégio de São Bento, blogger dde jogo PUGB MOBILE e do Tiktok. Linguagens: Mnadarim, Português, Inglês e Espanhol.
+**Siyu Wei**, estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie, professora assistente de Mandarim do Colégio de São Bento, blogger dde jogo PUGB MOBILE e do Tiktok. Linguagens: Mandarim, Português, Inglês e Espanhol.
 
 Descrição:
 
