@@ -7,13 +7,13 @@ TIA: 31965598
 
 # Página Inicial
 
-![](https://imgur.com/snRKUUh)
+![](https://i.imgur.com/snRKUUh.png)
 
 https://imgur.com/snRKUUh
 
 
 # Página de Carrinho
 
-![](https://imgur.com/4sM1Vgp)
+![](https://i.imgur.com/4sM1Vgp.png)
 
 https://imgur.com/4sM1Vgp
