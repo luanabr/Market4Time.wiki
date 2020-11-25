@@ -1,3 +1,8 @@
+Luana Brugnaro de Souza Braga
+TIA:31945325
+
+***
+
 Projeto criado por:  
 
 **Katia Goldchleger**, estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie,filha de pais russos, membro da equipe de vôlei da FCI. Hobbies: vôlei, leitura e música.
