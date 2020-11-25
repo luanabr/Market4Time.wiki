@@ -4,6 +4,8 @@ TIA:31965598
 
 ***
 
+![](https://i.imgur.com/v6Tc67z.png)
+
 
 _**Regras de Negócio Casos de Uso**_
 
