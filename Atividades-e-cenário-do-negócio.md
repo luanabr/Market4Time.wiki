@@ -1,3 +1,9 @@
+Luana Brugnaro de Souza Braga
+TIA: 31945325
+
+***
+
+
 O cenário do nosso projeto é um e-commerce com um público voltado para pessoas de 18 a 60 anos.
 
 Empresas e pessoas que buscam um melhor comércio podem ter interação com esse negócio.
