@@ -5,7 +5,7 @@ TIA: 31945325
 ***
 
 
-Regras de Negócio Casos de Uso
+**Regras de Negócio Casos de Uso**
 
 RN1-As contas de acesso só serão criadas após a validação do e-mail do solicitante e da aprovação do registro de usuário
 
@@ -13,8 +13,8 @@ RN2-O link de validação de e-mail para liberação do registro ficará válido
 
 RN3-Os vendedores não podem ter antecedentes criminais
 
-Caso de Uso 2 - Visão Vendedores
-Nome:Registro do usuário
+**Caso de Uso 2 - Visão Vendedores**
+**Nome:Registro do usuário**
 
 Atores:Vendedores
 
@@ -43,18 +43,18 @@ Fluxo Principal:
 13. Sistema informa a situação do usuário que está esperando a aprovação pela Maket4Time e deve receber liberação em breve
 
 
-Caso de Uso 2 - Visão Consumidores
-Nome:Fazer compras
+**Caso de Uso 2 - Visão Vendedores**
+**Nome:Fazer vendas**
 
 Atores:Consumidores
 
-Sumário:Permitir o consumidor fazer compras a plataforma da Maket4Time
+Sumário:Permitir o vendedor fazer compras a plataforma da Maket4Time
 
 Regras de Negócio:RN3
 
 Pré-condições:Registro Aprovado
 
-Pós-condições:Informação de envio de produto ao consumidor
+Pós-condições:Possuir os produtos
 
 Fluxo Principal:
 
