@@ -20,3 +20,11 @@ Passo a passo:
 6-Sistema atualiza compras do usuário
 
 ![](https://i.imgur.com/Nx58J5N.png)
+
+
+***
+
+### Diagrama de Sequência Completo
+
+![](https://i.imgur.com/tEo5n8T.png)
+
