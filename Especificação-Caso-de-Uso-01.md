@@ -6,7 +6,6 @@ TIA:31965598
 
 ![](https://i.imgur.com/v6Tc67z.png)
 
-
 _**Regras de Negócio Casos de Uso**_
 
 **RN1**-As contas de acesso só serão criadas após a validação do e-mail do solicitante e da aprovação do registro de usuário
