@@ -7,14 +7,14 @@ Diagrama de casos de uso:
 
 
 
-![](https://i.imgur.com/jWNStoi.png)
+![](https://i.imgur.com/wrzK6Re.png)
 
 
 ***
 
 Dicionário:
 
-Ator: Consumidor
+**Ator: Consumidor**
 
 Atributos:
 * Nome
@@ -24,11 +24,11 @@ Atributos:
 * Senha
 
 Usos:
-* Cadastro
-* Pagamento
-* Compra de produtos
+* Cadastro do usuário 
+* Compra
+* Recebimento do produto
 
-Ator: Vendedor
+**Ator: Vendedor**
 
 Atributos:
 * Nome
@@ -38,5 +38,15 @@ Atributos:
 * Senha
 
 Usos:
-* Cadastro
-* Venda de produtos
+* Cadastro do usuário
+* Cadastro do produto
+* Venda 
+* recebimento do dinheiro
+
+**Ator: Administrador**
+
+Atributos:
+Não possui
+
+Usos:
+* Valida cadastro
