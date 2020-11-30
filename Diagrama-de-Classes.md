@@ -11,7 +11,7 @@ TIA: 31945325
 
 
 
-![](https://i.imgur.com/fDwVtcU.png)
+![](https://i.imgur.com/2vuKpZ2.png)
 
 
 
@@ -20,13 +20,13 @@ TIA: 31945325
 
 _**Dicionário:**_
 
-**OBS:** A maioria das relações é por associação. A única que não é por associação é a Classe Pagamento que é relação de dependência com a Classe Produto.
+**OBS:** A maioria das relações é por associação. A única que não é por associação é a Classe Pagamento que é relação de dependência com a Classe Compra.
 
 **Classe Consumidor**
 
 Atributos: Nome, CPF, E-mail, Endereço, Senha
 
-**Classe Site-Sistema**
+**Classe Compra**
 
 Atributos: Não possui
 
@@ -34,9 +34,9 @@ Atributos: Não possui
 
 Atributos: Nome, CPF, E-mail, Telefone, Senha
 
-**Classe Produtos**
+**Classe Produto**
 
-Atributos: Informação, Valor, Número
+Atributos: Informação, Valor, Quantidade
 
 **Classe Pagamento**
 
