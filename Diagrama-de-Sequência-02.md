@@ -15,4 +15,5 @@ _**Diagrama de Sequência de Venda**_
 ![](https://i.imgur.com/b9G386b.png)
 
 _**Diagrama Completo:**_
-![](https://i.imgur.com/Dy33iUT.png)
+
+![](https://i.imgur.com/juBHr67.png)
