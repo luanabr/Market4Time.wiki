@@ -12,13 +12,13 @@ Atores: Vendedores
 
 Sumário:Permitir o vendedor realizar vendas na plataforma da Maket4Time
 
-Regras de Negócio:RN3
-
 Pré-condições:Registro Aprovado e produto cadastrado 
 
 Pós-condições: Atualização do sistema com a venda
 
 Não há ponto de inclusão ou extensão
+
+![](https://i.imgur.com/Mp9ZgMb.png)
 
 **Fluxo Principal:**
 
