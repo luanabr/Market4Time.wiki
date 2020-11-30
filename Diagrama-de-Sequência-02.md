@@ -8,6 +8,11 @@ TIA: 31945325
 
 Visão do Vendedor
 
-Diagrama de Sequência de Venda
+_**Diagrama de Sequência de Venda**_
 
+**Diagrama Inicial:**
+
+![](https://i.imgur.com/b9G386b.png)
+
+_**Diagrama Completo:**_
 ![](https://i.imgur.com/Dy33iUT.png)
