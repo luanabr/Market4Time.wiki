@@ -6,11 +6,13 @@ TIA: 31945325
 ***
 
 
-_**Tela de Cadastro**_
+_**Caso de Uso: Venda**_
 
-![](https://i.imgur.com/z4qkClu.jpg)
+_**Tela de Login**_
+
+![](https://i.imgur.com/xHK1ibE.jpg)
 
 
 _**Tela do Vendedor**_
 
-![](https://i.imgur.com/vYkTawo.jpg)
+![](https://i.imgur.com/HZ0wOCf.jpg)
