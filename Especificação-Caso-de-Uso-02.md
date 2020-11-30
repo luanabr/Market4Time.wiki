@@ -5,67 +5,38 @@ TIA: 31945325
 ***
 
 
-**Regras de Negócio Casos de Uso**
-
-RN1-As contas de acesso só serão criadas após a validação do e-mail do solicitante e da aprovação do registro de usuário
-
-RN2-O link de validação de e-mail para liberação do registro ficará válido durante o período de 24 horas
-
-RN3-Os vendedores não podem ter antecedentes criminais
-
 **Caso de Uso 2 - Visão Vendedores**
-**Nome:Registro do usuário**
+**Nome: Venda**
 
-Atores:Vendedores
+Atores: Vendedores
 
-Sumário:Permitir o vendedor se registrar na plataforma da Maket4Time
-
-Regras de Negócio:RN1,RN2,RN3
-
-Pré-condições:Página de registro do usuário exibido
-
-Pós-condições:Informação do usuário armazenada
-
-Fluxo Principal:
-
-1. Usuário informa seu email e CPF e envia pedido de registro
-2. Sistema busca por e-mail e CPF por cadastro anterior
-3. Sistema exibe formulário identificação do usuário
-4. Usuário preenche formulário de identificação e submete
-5. Sistema valida e armazena os dados
-6. Sistema exibe formulário de Perfil do usuário
-7. Usuário preenche formulário e submete
-8. Sistema valida e armazena os dados
-9. Sistema envia e-mail de validação do e-mail do usuário
-10. Sistema exibe mensagem solicitando a validação do e-mail informado
-11. Usuário acessa seu e-mail e valida o e-mail clicando no link de validação enviado por e-mail
-12. Sistema atualiza situação do usuário para “Aguardando aprovação”
-13. Sistema informa a situação do usuário que está esperando a aprovação pela Maket4Time e deve receber liberação em breve
-
-
-**Caso de Uso 2 - Visão Vendedores**
-**Nome:Fazer vendas**
-
-Atores:Consumidores
-
-Sumário:Permitir o vendedor fazer compras a plataforma da Maket4Time
+Sumário:Permitir o vendedor realizar vendas na plataforma da Maket4Time
 
 Regras de Negócio:RN3
 
-Pré-condições:Registro Aprovado
+Pré-condições:Registro Aprovado e produto cadastrado 
 
-Pós-condições:Possuir os produtos
+Pós-condições: Atualização do sistema com a venda
 
-Fluxo Principal:
+Não há ponto de inclusão ou extensão
 
-1. Vendedor faça login na plataforma do Market4Time
+**Fluxo Principal:**
+
+1. Vendedor faz login na plataforma do Market4Time
 2. Sistema exibe a página de produto
-3. Vendedor verifica os dados do produto, as imagens e as características
-4. Vendedor verifica se uma venda foi realizada
-5. Vendedor verifica as características do produto (cor, tamanho, quantidade, etc.)
-6. Vendedor verifica o endereço do destinatário 
-7. Vendedor envia o(s) produto(s) para o destinatário
-8. Sistema armazena informações de localização do produto
-9. Sistema avisa que o produto foi entregue ao destinatário
-10. Sistema libera pagamento ao vendedor
-11. Sistema atualiza vendas do usuário
+3. Vendedor verifica se uma venda foi realizada
+4. Vendedor verifica as características do produto (cor, tamanho, quantidade, etc.)
+5. Vendedor verifica o endereço do destinatário 
+6. Vendedor envia o(s) produto(s) para o destinatário
+7. Sistema armazena informações de localização do produto e envia notificação de produto enviado
+8. Sistema avisa que o produto foi entregue ao destinatário
+9. Sistema libera pagamento ao vendedor
+10. Sistema atualiza vendas do usuário
+
+![](https://i.imgur.com/osJ8dqb.png)
+
+**Fluxos Alternativos:**
+
+![](https://i.imgur.com/WLTZeDd.png)
+
+![](https://i.imgur.com/j6KZdJw.png)
